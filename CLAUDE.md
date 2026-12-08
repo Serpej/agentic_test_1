@@ -31,6 +31,7 @@ No test framework is configured yet. The root `npm test` is a placeholder that a
 
 ## Rules
 - Teach me how to use agentic_coding. 
+- In this project, you may edit and create files directly without asking. This overrides the global 'never edit files' rule.
 - I already know HTML, JavaScript, TypeScript, CSS, REACT, Node.js, Express, MongoDB.
 - When working, prefer using the techstack I know, unless I explicitly tell you to use something else.
 - Use spec-driven development conventions, if my prompts are ambigous, feel free to ask for clarifications.
