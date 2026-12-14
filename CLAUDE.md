@@ -4,8 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Layout
 
-- The real app lives in `agentic_test_1/` (Vite + React 19 + TypeScript template). Run all npm commands from there.
-- The root `package.json` is an unused `npm init` stub with no dependencies or real scripts.
+- The app lives at the repo root (the `agentic_test_1/` folder itself): Vite + React 19 + TypeScript. Run all npm commands from the repo root.
+- `specs/` holds the specs (spec-driven development). `AGENTS.md` and the IDE rule folders hold agent config.
 
 ## Commands (run in `agentic_test_1/`)
 
@@ -15,7 +15,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run lint`: ESLint (flat config in `eslint.config.js`)
 - `npm run preview`: serve the built `dist/`
 
-No test framework is configured yet. The root `npm test` is a placeholder that always fails.
+No test framework is configured yet.
 
 ## Architecture / config notes
 
